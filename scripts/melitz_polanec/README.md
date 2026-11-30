@@ -4,8 +4,8 @@ Desde el 13 de noviembre de 2026, este repositorio es el destino de todo desarro
 
 ## Estructura
 
-- `melitz-polanec.tex`: segundo boletín, reutiliza `Paper/configuracion.tex` y la portada institucional.
-- `main.tex`: informe agregado original; permanece independiente.
+- `main.tex`: boletín empresarial (documento principal de Overleaf); reutiliza `Paper/configuracion.tex` y la portada institucional.
+- `informe_agregado.tex`: informe agregado original; permanece independiente.
 - `Paper/sections/melitz_polanec/`: texto y cuadro del boletín empresarial.
 - `Paper/figures/melitz_polanec/`: figuras de EAM, EAC y EAS.
 - `scripts/melitz_polanec/`: scripts 01–09 migrados y adaptados.
@@ -33,11 +33,11 @@ python scripts/melitz_polanec/cuadro_boletin.py
 python scripts/melitz_polanec/12_datos_contexto.py      # GEIH, EMICRON, EDIT, Banco Mundial (requiere GEIH_DIR)
 Rscript scripts/melitz_polanec/13_analisis_paneles.R     # dispersión, tamaño, tipo de reasignación, concentración
 python scripts/melitz_polanec/14_figuras_contexto.py     # figuras ctx_*.pdf
-pdflatex -interaction=nonstopmode -halt-on-error melitz-polanec.tex
-pdflatex -interaction=nonstopmode -halt-on-error melitz-polanec.tex
+pdflatex -interaction=nonstopmode -halt-on-error main.tex
+pdflatex -interaction=nonstopmode -halt-on-error main.tex
 ```
 
-Para compilar desde resultados existentes basta ejecutar las últimas tres líneas. En Overleaf seleccionar `melitz-polanec.tex` como documento principal para este boletín; `main.tex` sigue compilando el informe original.
+Para compilar desde resultados existentes basta ejecutar las últimas tres líneas. En Overleaf, `main.tex` es el documento principal por defecto (el boletín); `informe_agregado.tex` compila el informe original.
 
 ## Estado y límites
 

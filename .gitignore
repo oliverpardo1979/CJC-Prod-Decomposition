@@ -2,7 +2,7 @@
 *.log
 *.out
 *.synctex.gz
-main.pdf
+informe_agregado.pdf
 __pycache__/
 
 # Microdatos empresariales y archivos locales

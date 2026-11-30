@@ -1,7 +1,7 @@
 # Convenciones del proyecto
 
 Este es el repositorio activo para el análisis Melitz–Polanec del CJC.
-Mantener el informe agregado existente (`main.tex`) y el empresarial (`melitz-polanec.tex`) como entradas independientes.
+El boletín empresarial es `main.tex` (documento principal de Overleaf); el informe agregado original es `informe_agregado.tex`. Mantenerlos como entradas independientes.
 Respetar `scripts/`, `data/`, `Paper/sections/` y `Paper/figures/`; usar subcarpetas `melitz_polanec`.
 Conservar el formato institucional de `Paper/configuracion.tex`; hacer cambios específicos mediante redefiniciones en la entrada empresarial.
 Los insumos externos se localizan con `CJC_SOURCE_ROOT`. Nunca incorporar paneles empresariales o microdatos a Git.
