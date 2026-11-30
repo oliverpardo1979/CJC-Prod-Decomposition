@@ -1,43 +1,160 @@
 [
   {
     "id": "melitz2015",
-    "procedencia_local": "Copia del artículo publicado ya disponible en el proyecto; conservada tras fallar la descarga directa.",
     "url": "https://melitz.scholars.harvard.edu/sites/g/files/omnuum5906/files/melitz/files/melitz_et_al-2015-the_rand_journal_of_economics.pdf",
     "fecha": "2026-11-22",
-    "archivo": "pdf\\melitz2015.pdf",
-    "sha256": "e9d08869a060b9c3f9187fe58b116761d88c1c8262239aee26c88b917f0dbbc0"
+    "archivo": "pdf/melitz2015.pdf",
+    "sha256": "e9d08869a060b9c3f9187fe58b116761d88c1c8262239aee26c88b917f0dbbc0",
+    "procedencia_local": "Copia del artículo publicado ya disponible en el proyecto; conservada tras fallar la descarga directa."
   },
   {
     "id": "ifc2022",
     "url": "https://www.ifc.org/content/dam/ifc/doc/mgrt/cpsd-chile.pdf",
     "fecha": "2026-11-22",
-    "archivo": "pdf\\ifc2022.pdf",
+    "archivo": "pdf/ifc2022.pdf",
     "sha256": "ba5928cec6ee722ce3226ca31f250c2caf771fcbc368043310728a3cadf276a9"
   },
   {
     "id": "cesar2020",
     "url": "https://mpra.ub.uni-muenchen.de/110075/1/MPRA_paper_110075.pdf",
     "fecha": "2026-11-22",
-    "archivo": "pdf\\cesar2020.pdf",
+    "archivo": "pdf/cesar2020.pdf",
     "sha256": "d51e7cfa8f7d6366f3e91fb6d2c5dba121f3361e51b9eaa4df4d41d788dfed2b"
+  },
+  {
+    "id": "brown2018",
+    "url": "https://doi.org/10.1007/s10961-018-9678-0",
+    "error": "Sin copia local: descarga automática rechazada o sin versión abierta; no se cita en el boletín."
   },
   {
     "id": "wb2024",
     "url": "https://documents1.worldbank.org/curated/en/099042525165519971/pdf/P177730-ca16ae09-fb9a-4f6a-a7f4-b88f1347d370.pdf",
     "fecha": "2026-11-22",
-    "archivo": "pdf\\wb2024.pdf",
+    "archivo": "pdf/wb2024.pdf",
     "sha256": "6b4dbc19f66aa803f9d3e44910d05a4617f52f6d1d0e697cdd268402530bf761"
   },
   {
     "id": "imf2025",
     "url": "https://www.imf.org/-/media/files/publications/reo/whd/2025/october/english/ch2.pdf",
-    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+    "fecha": "2026-11-24",
+    "archivo": "pdf/imf2025.pdf",
+    "sha256": "a949ba4b134708c9024aac8d11bffd273eabbc65b3562421722f46baab66f703",
+    "procedencia_local": "Descargado manualmente por el usuario desde el navegador."
   },
   {
     "id": "benhassine2019",
     "url": "https://www.insee.fr/en/statistiques/fichier/4173215/507-508_Ben-Hassine-EN.pdf",
     "fecha": "2026-11-22",
-    "archivo": "pdf\\benhassine2019.pdf",
+    "archivo": "pdf/benhassine2019.pdf",
     "sha256": "cb6e79217a58917004772ec7e79d6d846a37b44440a56f616f9280e9194a0b13"
+  },
+  {
+    "id": "song2021",
+    "url": "https://koreascience.kr/article/JAKO202107861294397.pdf",
+    "fecha": "2026-11-24",
+    "archivo": "pdf/song2021.pdf",
+    "sha256": "5088580800027c5aea04e5f629ac15d9ee48887e84a572b0d9172ca712f4ee9d"
+  },
+  {
+    "id": "eslava2004",
+    "url": "https://www.nber.org/system/files/working_papers/w10367/w10367.pdf",
+    "fecha": "2026-11-24",
+    "archivo": "pdf/eslava2004.pdf",
+    "sha256": "328642c2504c50211e32d86d9e50aea48e1d554037dfc07c5c2448f8cff123e5"
+  },
+  {
+    "id": "eslava2006",
+    "url": "https://www.imf.org/external/pubs/ft/staffp/2006/03/pdf/eslava.pdf",
+    "fecha": "2026-11-24",
+    "archivo": "pdf/eslava2006.pdf",
+    "sha256": "f9b472ca8f4b364affadce0c97a510ab4121a27f40788464a53758d426496e5c",
+    "procedencia_local": "Descargado manualmente por el usuario desde el navegador."
+  },
+  {
+    "id": "foster2001",
+    "url": "https://www.nber.org/system/files/chapters/c10129/c10129.pdf",
+    "fecha": "2026-11-24",
+    "archivo": "pdf/foster2001.pdf",
+    "sha256": "d3018980b41d2ae15dec762607ed6d8e85d85c81be8350f50765a2f9b71dd649"
+  },
+  {
+    "id": "pancost2022",
+    "url": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
+    "fecha": "2026-11-24",
+    "archivo": "pdf/pancost2022.pdf",
+    "sha256": "f65977f2453e89c7c355005d660348609fa3a74e173f578a813872d3b0eb981b"
+  },
+  {
+    "id": "olley1996",
+    "url": "https://www.nber.org/system/files/working_papers/w3977/w3977.pdf",
+    "fecha": "2026-11-24",
+    "archivo": "pdf/olley1996.pdf",
+    "sha256": "59a7c4e00a15fb52d6e453118d80edf48f987619b0a62e56732c96edd5a35c7c"
+  },
+  {
+    "id": "griliches1995",
+    "url": "https://www.nber.org/system/files/working_papers/w4059/w4059.pdf",
+    "fecha": "2026-11-24",
+    "archivo": "pdf/griliches1995.pdf",
+    "sha256": "4d846d8cda0c2c9a8e10189a82f4db2c6742ea23f6257bc6cf37500c2218ac99"
+  },
+  {
+    "id": "bartelsman2013",
+    "url": "https://www.nber.org/system/files/working_papers/w15490/w15490.pdf",
+    "fecha": "2026-11-24",
+    "archivo": "pdf/bartelsman2013.pdf",
+    "sha256": "caf5e9ec2f6cb14fdc4c85872a96ee67d59dc11973730c567dd5ec106ea730b3"
+  },
+  {
+    "id": "mexico2021",
+    "url": "https://documents1.worldbank.org/curated/en/099100103252224294/pdf/P17082908942250380867901fba9060dcbc.pdf",
+    "fecha": "2026-11-24",
+    "archivo": "pdf/mexico2021.pdf",
+    "sha256": "2bb8583d10e6b42d3eef1a575f733848347e66f830b24aeba61b02c5088bf83f"
+  },
+  {
+    "id": "colombia2024",
+    "url": "https://www.imf.org/-/media/files/publications/cr/2024/english/1colea2024002.pdf",
+    "fecha": "2026-11-24",
+    "archivo": "pdf/colombia2024.pdf",
+    "sha256": "2204af9465a42f1e98dbb70b4fa725fc269f99d976e87fa317a60ac1649b2d75",
+    "procedencia_local": "Descargado manualmente por el usuario desde el navegador."
+  },
+  {
+    "id": "portugal2022",
+    "url": "https://imf.org/-/media/Files/Publications/CR/2022/English/1PRTEA2022002.ashx",
+    "fecha": "2026-11-24",
+    "archivo": "pdf/portugal2022.pdf",
+    "sha256": "89928a92330f3d5c5f796b30de8dbe3312e446c4fe324962f75b4cbebe5e5164",
+    "procedencia_local": "Descargado manualmente por el usuario desde el navegador."
+  },
+  {
+    "id": "harris2019",
+    "url": "https://durham-repository.worktribe.com/OutputFile/1351308",
+    "fecha": "2026-11-24",
+    "archivo": "pdf/harris2019.pdf",
+    "sha256": "842996d308998f1532ce3f9537b27f030bbfbc4417abe4a88d73d9c32ca3d2db",
+    "procedencia_local": "Descargado manualmente por el usuario desde el navegador."
+  },
+  {
+    "id": "opce2024",
+    "url": "https://www.fbbva.es/wp-content/uploads/2025/01/DE_2025_productividad_espana_motores_de_cambio_informe_opce_2024_version_preliminar.pdf",
+    "fecha": "2026-11-24",
+    "archivo": "pdf/opce2024.pdf",
+    "sha256": "b1830a664a3f1dfb519d89a27797d35a877062c59fa09f69b22f00d83b852656"
+  },
+  {
+    "id": "fentanes2024",
+    "url": "https://storage.googleapis.com/jnl-lse-j-elaceaj-files/journals/1/articles/461/6718bff9474e0.pdf",
+    "fecha": "2026-11-24",
+    "archivo": "pdf/fentanes2024.pdf",
+    "sha256": "d6c6ac2113cbf1df375b482670456133987fff08bebc3b849e913b341e6dd6ef"
+  },
+  {
+    "id": "ecuador2024",
+    "url": "https://documents1.worldbank.org/curated/en/099050924131536292/pdf/P17797312cbabc01b189011ce0839cba821.pdf",
+    "fecha": "2026-11-24",
+    "archivo": "pdf/ecuador2024.pdf",
+    "sha256": "3d5637e5e9aee4238103c8ff66458321a51c2d3e457334a7e63e61116cf47699"
   }
 ]

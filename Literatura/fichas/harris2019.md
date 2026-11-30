@@ -8,10 +8,10 @@
 - **Periodo:** 1973-2012; descomposición 1994-2012
 - **Metodo:** MP y FHK
 - **Medida:** PTF de plantas; pesos de producción bruta real
-- **Lectura:** Versión de autor: resumen, ecuaciones y tabla 4; publicación verificada en Durham
-- **Localizador:** Versión de autor: resumen, ecuaciones y tabla 4; publicación verificada en Durham
-- **Hallazgo:** En 1994-2012 la covarianza positiva compensa una media negativa; entrada y salida aportan positivamente.
+- **Lectura:** Versión aceptada del autor: secciones 4-5 y cuadros 2-4
+- **Localizador:** Cuadro 3, página 32
+- **Hallazgo:** Con DOPD: 1994-2012 total 1,46%/año; interno -0,48; reasignación 1,34; entrada 0,54; salida 0,06. FHK da 1,06 a la entrada.
 - **Uso:** Ver cuadro comparativo: distinguir resultado, interpretación y alcance.
 - **Url:** https://doi.org/10.1177/002795011924700112
 
-Consulta: 22 de noviembre de 2026. Síntesis propia; no transcripción.
+Consulta: noviembre de 2026. Síntesis propia; no transcripción.

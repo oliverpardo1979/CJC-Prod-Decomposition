@@ -1,11 +1,11 @@
 # Descomposición de la productividad laboral en Colombia
 
-## Fase actual: revisión de literatura
+## Fase actual: primer borrador completo (24 de noviembre de 2026)
 
-El documento activo sigue siendo `melitz-polanec.tex` y su salida `melitz-polanec.pdf`. Por decisión editorial, contiene solamente portada, revisión de literatura y referencias. Las secciones de resultados, metodología propia y conclusiones no se incluyen en esta fase. Sus fuentes se conservan para retomarlas después.
+`melitz-polanec.tex` es ahora el boletín completo: resumen ejecutivo, nueve secciones (productividad e inversión, tejido empresarial, descomposición, tipo de reasignación, innovación y financiación, competencia y fricciones, comparación internacional, opciones de política, alcance) y dos anexos (método y revisión de literatura). Las secciones están en `Paper/sections/melitz_polanec/S1_*.tex` a `S9_*.tex`; `Introduccion.tex`, `Hallazgos.tex` y `Cierre.tex` quedan como versiones anteriores sin usar.
 
-La revisión contiene veinte referencias organizadas en cuadros: fundamentos del método, América Latina, otros países y comparabilidad. [Literatura/README.md](Literatura/README.md) y las fichas registran el alcance de cada consulta. Las copias PDF locales se excluyen de Git.
+Fuentes nuevas: GEIH 2025, anexos de la EMICRON 2024 y del IMIE 2025, microdatos de la EDIT X (industria 2019--2020), Indicadores del Desarrollo Mundial del Banco Mundial e informes de contexto (OCDE, KPMG, B-READY, índice logístico, Banco de la República). Los PDF citados están en `Literatura/pdf/` (no se versionan).
 
-Compilar dos veces con `pdflatex -interaction=nonstopmode -halt-on-error melitz-polanec.tex`. El antiguo integrador `11_actualizar_borrador.py` está desactivado para no reinsertar las secciones retiradas. `main.tex` mantiene independiente el informe agregado original.
+Compilar dos veces con `pdflatex -interaction=nonstopmode -halt-on-error melitz-polanec.tex`. `main.tex` mantiene independiente el informe agregado original.
 
 Véase [la guía de reproducción de resultados](scripts/melitz_polanec/README.md). Los microdatos no se incorporan al repositorio.

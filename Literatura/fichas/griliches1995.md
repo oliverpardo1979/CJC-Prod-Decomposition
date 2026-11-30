@@ -8,10 +8,10 @@
 - **Periodo:** 1979-1988
 - **Metodo:** GR
 - **Medida:** PTF industrial
-- **Lectura:** Resumen editorial
+- **Lectura:** Resumen e introducción; copia local: documento de trabajo NBER 4059 (1992), titulado Productivity and Firm Turnover in Israeli Industry
 - **Localizador:** Resumen editorial
 - **Hallazgo:** Predomina la mejora interna; las futuras salientes presentan menor productividad varios años antes de salir.
 - **Uso:** Ver cuadro comparativo: distinguir resultado, interpretación y alcance.
 - **Url:** https://www.sciencedirect.com/science/article/pii/030440769401601U
 
-Consulta: 22 de noviembre de 2026. Síntesis propia; no transcripción.
+Consulta: noviembre de 2026. Síntesis propia; no transcripción.

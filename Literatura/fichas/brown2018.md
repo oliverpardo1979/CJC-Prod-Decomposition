@@ -14,4 +14,4 @@
 - **Uso:** Referencia regional de contexto. No clasificar como réplica DOPD confirmada ni extraer cifras del texto no consultado.
 - **Url:** https://doi.org/10.1007/s10961-018-9678-0
 
-Consulta: 22 de noviembre de 2026. Síntesis propia; no transcripción.
+Consulta: noviembre de 2026. Síntesis propia; no transcripción.

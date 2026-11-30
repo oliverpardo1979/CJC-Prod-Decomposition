@@ -1,16 +1,28 @@
-\section{3. Metodología}
-\textbf{Qué medimos.} Para cada empresa dividimos el valor agregado real por el número de personas ocupadas. Luego calculamos un promedio en el que las empresas con más trabajadores pesan más. Así, el indicador resume la productividad laboral del empleo cubierto por cada encuesta.
+\section{Método y datos}\label{anx:metodo}
+\subsection{La descomposición}
+La productividad de un sector en el año $t$ es el promedio de la productividad de cada empresa, $\varphi_{it}=\log(\text{valor agregado real}_{it}/\text{personal}_{it})$, ponderado por su participación en el empleo del sector, $s_{it}$: $\Phi_t=\sum_i s_{it}\varphi_{it}$. Entre un año inicial (1) y uno final (2), las empresas se dividen en sobrevivientes ($S$, presentes en ambos años), entrantes ($E$, solo al final) y salientes ($X$, solo al inicio). Con $s_{Gt}$ la participación de cada grupo y $\Phi_{Gt}$ su productividad promedio ponderada, Melitz y Polanec (2015) muestran que
+\begin{equation*}
+\Delta\Phi=\underbrace{\Delta\bar{\varphi}_S}_{\text{dentro}}+\underbrace{\Delta\mathrm{cov}_S}_{\text{reasignación}}+\underbrace{s_{E2}\left(\Phi_{E2}-\Phi_{S2}\right)}_{\text{entrada}}+\underbrace{s_{X1}\left(\Phi_{S1}-\Phi_{X1}\right)}_{\text{salida}},
+\end{equation*}
+donde $\bar{\varphi}_S$ es el promedio simple de las sobrevivientes y $\mathrm{cov}_S$, la covarianza entre su participación y su productividad. El índice es un promedio de logaritmos, no el logaritmo del valor agregado total por trabajador. Los resultados se expresan en puntos logarítmicos multiplicados por 100. Para comparar, también calculamos las descomposiciones de Griliches y Regev (1995) y de Foster, Haltiwanger y Krizan (2001); el anexo~\ref{anx:literatura} explica sus diferencias.
 
-\textbf{Cómo separamos el cambio.} Comparamos las empresas que aparecen al inicio y al final del periodo. Las presentes en ambos años son sobrevivientes; las observadas solo al final son entrantes y las observadas solo al inicio son salientes. El cambio total se divide en cuatro aportes:
-\begin{enumerate}[leftmargin=*,itemsep=2pt]
-\item cambio dentro de las empresas que permanecen;
-\item reasignación entre empresas que permanecen;
-\item diferencia entre entrantes y sobrevivientes al final;
-\item diferencia entre sobrevivientes y salientes al inicio.
-\end{enumerate}
-Cada aporte puede subir o bajar el indicador. Su suma es el cambio total. La literatura explica con más detalle la lectura de los signos.
+\subsection{Datos y decisiones}
+\begin{table}[H]\centering\footnotesize
+\caption{Datos de la descomposición}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{2.4cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+ & Industria (EAM) & Comercio (EAC) & Servicios (EAS) \\
+\midrule
+Unidad & Empresa (se agrupan sus establecimientos) & Empresa & Empresa \\
+Muestra & Valor agregado, personal y activos positivos & Valor agregado y personal positivos; antes de 2013 solo el estrato de inclusión forzosa & Valor agregado y personal positivos \\
+Deflactor & Índice de precios del productor de la industria & Deflactor implícito del valor agregado de comercio, transporte y alojamiento & Deflactor implícito de los servicios \\
+Ventanas & 2010--15, 2015--19, 2019--24 & 2015--19, 2020--24 & 2010--15, 2015--19, 2019--24 \\
+Advertencias & Umbral de 10 o más empleados; no hay año 2020 comparable & El identificador cambia en 2014 y en 2020; en 2017 y 2018 se corrigieron columnas intercambiadas & Identificador continuo \\
+\bottomrule
+\end{tabularx}
+\fuente{DANE. Los deflactores son comunes a todas las empresas de cada encuesta: solo desplazan el componente «dentro», no la reasignación, la entrada ni la salida.}
+\end{table}
 
-\textbf{Datos y alcance.} Usamos EAM para industria, EAC para comercio y EAS para servicios. En EAM se agrupan establecimientos por empresa. El valor agregado se expresa en precios constantes con los deflactores disponibles para cada encuesta. Las participaciones se calculan con empleo. El resultado representa las unidades cubiertas y seleccionadas en cada encuesta, no a todas las empresas del país.
+\textbf{Entrada y salida de la muestra.} Una empresa «entra» cuando aparece en la encuesta y «sale» cuando deja de aparecer. Esto incluye empresas que cruzan los umbrales de cobertura, no solo nacimientos y cierres.
 
-La presencia en la encuesta define entrada y salida; por ello, los cambios de cobertura e identificación pueden afectar esos componentes. El panel industrial no tiene observación comparable para 2020. En comercio no es posible enlazar directamente los identificadores entre 2019 y 2020.
-\clearpage
+\textbf{Análisis complementarios.} La dispersión es la diferencia entre los percentiles 90 y 10 de $\varphi_{it}$ por año. El tipo de reasignación compara el empleo inicial y final de las sobrevivientes según su cuartil de productividad inicial. La concentración es la participación de las cuatro mayores empresas en el valor agregado de su clase CIIU de cuatro dígitos, promediada con el valor agregado de cada clase. La GEIH, la EMICRON y la EDIT se describen en el texto. Todos los cálculos se reproducen con los scripts 01--14 de \texttt{scripts/melitz\_polanec}.

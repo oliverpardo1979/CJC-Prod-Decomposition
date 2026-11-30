@@ -10,12 +10,13 @@
     "periodo": "1995-2000",
     "metodo": "DOPD; comparación GR y FHK",
     "medida": "PTF y productividad laboral",
-    "lectura": "Texto del artículo, metodología y resultados",
+    "lectura": "Texto completo, apéndice y cuadros 2-5",
     "localizador": "Ecuación 6; tablas 3-6",
     "hallazgo": "Cambiar la referencia de entrada y salida modifica sustancialmente los aportes atribuidos a los distintos grupos. La reasignación entre sobrevivientes cobra mayor importancia en su aplicación eslovena.",
     "uso": "Fundamento metodológico; no trasladar magnitudes a Colombia sin armonización.",
     "url": "https://doi.org/10.1111/1756-2171.12088",
-    "descarga": "https://melitz.scholars.harvard.edu/sites/g/files/omnuum5906/files/melitz/files/melitz_et_al-2015-the_rand_journal_of_economics.pdf"
+    "descarga": "https://melitz.scholars.harvard.edu/sites/g/files/omnuum5906/files/melitz/files/melitz_et_al-2015-the_rand_journal_of_economics.pdf",
+    "citada": true
   },
   {
     "id": "ifc2022",
@@ -28,12 +29,13 @@
     "periodo": "1996-2003; 2003-2010; 2010-2015",
     "metodo": "Melitz-Polanec",
     "medida": "PTF manufacturera; ponderación por ventas",
-    "lectura": "Capítulo 3.1; tabla y notas",
+    "lectura": "Sección 3.1 y cuadro 3.1",
     "localizador": "Páginas impresas 14-16; tabla 3.1; PDF páginas 45-47",
     "hallazgo": "En 2010-2015: media negativa, covarianza positiva, entrada negativa y salida positiva. El informe atribuye los cálculos a Garcia-Marin (2021), informe técnico no consultado por separado.",
     "uso": "Comparar signos; no equiparar PTF y ventas con VA por ocupado y empleo.",
     "url": "https://www.ifc.org/content/dam/ifc/doc/mgrt/cpsd-chile.pdf",
-    "descarga": "https://www.ifc.org/content/dam/ifc/doc/mgrt/cpsd-chile.pdf"
+    "descarga": "https://www.ifc.org/content/dam/ifc/doc/mgrt/cpsd-chile.pdf",
+    "citada": true
   },
   {
     "id": "cesar2020",
@@ -46,12 +48,13 @@
     "periodo": "1995-2006; ventanas de 1, 2 y 3 años",
     "metodo": "Melitz-Polanec y regresiones instrumentales",
     "medida": "PTF de plantas; participaciones de ventas",
-    "lectura": "Publicación verificada en JSTOR; apéndice de versión de autor diciembre 2019",
+    "lectura": "Apéndice A, descomposición y cuadro A5 (copia de autor)",
     "localizador": "Apéndice A, tabla A5; páginas impresas 43-45 de copia de autor",
     "hallazgo": "La descomposición se utiliza para estudiar un choque comercial. No encuentra efecto significativo sobre PTF industrial total; algunos aportes de reasignación y salida dependen del horizonte.",
     "uso": "Distinguir efecto de un choque de contribución contable observada; no atribuir nuestros cambios al comercio.",
     "url": "https://www.jstor.org/stable/27007012",
-    "descarga": "https://mpra.ub.uni-muenchen.de/110075/1/MPRA_paper_110075.pdf"
+    "descarga": "https://mpra.ub.uni-muenchen.de/110075/1/MPRA_paper_110075.pdf",
+    "citada": true
   },
   {
     "id": "brown2018",
@@ -69,7 +72,8 @@
     "hallazgo": "El resumen destaca diferencias entre periodos de recesión y expansión en el papel de las sobrevivientes y la reasignación.",
     "uso": "Referencia regional de contexto. No clasificar como réplica DOPD confirmada ni extraer cifras del texto no consultado.",
     "url": "https://doi.org/10.1007/s10961-018-9678-0",
-    "descarga": null
+    "descarga": null,
+    "citada": false
   },
   {
     "id": "wb2024",
@@ -79,15 +83,16 @@
     "publicacion": "Banco Mundial, Washington DC",
     "tipo": "Informe institucional",
     "pais": "Colombia",
-    "periodo": "2012-2020",
+    "periodo": "2012-2020 (manufactura); 2010-2020 (servicios)",
     "metodo": "Melitz-Polanec; anexo 9",
     "medida": "Productividad laboral manufacturera",
-    "lectura": "Sección 4.3 y anexo 9; no libro completo",
+    "lectura": "Sección 4.3, figuras 4.6-4.8, resultados de servicios y anexo 9; no libro completo",
     "localizador": "Páginas impresas 144-146 y 225-226; figura 4.6",
-    "hallazgo": "La dinámica agregada sigue principalmente el componente interno de sobrevivientes. Este resultado requiere reconciliación con el predominio de covarianza de nuestro ejercicio.",
+    "hallazgo": "Manufactura 2012-2020: cambio medio anual -5,9; interno -7,9; reasignación (incluye entrada y salida) +2,0. Las notas de figuras indican valor agregado en dólares deflactado con IPC; el anexo menciona IPP.",
     "uso": "Prioridad de validación nacional: armonizar unidad, fechas, pesos y deflactores antes de comparar cifras.",
     "url": "https://documents1.worldbank.org/curated/en/099042525165519971/pdf/P177730-ca16ae09-fb9a-4f6a-a7f4-b88f1347d370.pdf",
-    "descarga": "https://documents1.worldbank.org/curated/en/099042525165519971/pdf/P177730-ca16ae09-fb9a-4f6a-a7f4-b88f1347d370.pdf"
+    "descarga": "https://documents1.worldbank.org/curated/en/099042525165519971/pdf/P177730-ca16ae09-fb9a-4f6a-a7f4-b88f1347d370.pdf",
+    "citada": true
   },
   {
     "id": "imf2025",
@@ -97,15 +102,16 @@
     "publicacion": "Regional Economic Outlook: Western Hemisphere, octubre 2025, capítulo 2",
     "tipo": "Informe institucional",
     "pais": "Brasil; Colombia; México y comparadores",
-    "periodo": "Ver figura 2.3 y anexo del informe; no serie homogénea al ejercicio CJC",
+    "periodo": "2005-2019",
     "metodo": "Combinación GR y Melitz-Polanec",
     "medida": "PTF estimada; Orbis",
-    "lectura": "Capítulo 2 y notas 7-8; anexo en línea no revisado",
-    "localizador": "Sección 2.2; figura 2.3; notas 7-8",
-    "hallazgo": "El diagnóstico regional combina debilidad del crecimiento interno y reasignación limitada. Advierte sesgo de Orbis hacia empresas grandes en Brasil y México.",
+    "lectura": "Capítulo 2, sección 2.2 y figura 2.3; anexo en línea no revisado",
+    "localizador": "Páginas 27-29; figura 2.3",
+    "hallazgo": "Brasil, Colombia y México: PTF -0,7%/año; sobrevivientes -1,5 (interno -1,6, reasignación 0); entrada y salida +0,9. Resultado dominado por Brasil y México.",
     "uso": "Contexto regional, no aplicación DOPD pura ni comparación directa con encuestas DANE.",
     "url": "https://www.imf.org/-/media/files/publications/reo/whd/2025/october/english/ch2.pdf",
-    "descarga": "https://www.imf.org/-/media/files/publications/reo/whd/2025/october/english/ch2.pdf"
+    "descarga": "https://www.imf.org/-/media/files/publications/reo/whd/2025/october/english/ch2.pdf",
+    "citada": true
   },
   {
     "id": "benhassine2019",
@@ -118,12 +124,13 @@
     "periodo": "2000-2007; 2008/2009-2012",
     "metodo": "MP, GR y FHK",
     "medida": "PTF empresarial",
-    "lectura": "Texto, metodología y nota 16",
+    "lectura": "Cuadro 2, figuras II-III y nota 16",
     "localizador": "Sección de descomposición MP; página 123, nota 16",
-    "hallazgo": "Después de la crisis, la reasignación amortigua el deterioro interno. La nota 16 documenta un orden de aportes de entrada entre métodos distinto al esperado a partir del ejemplo esloveno.",
+    "hallazgo": "Con MP, en 2008-2012 el componente interno y la reasignación entre continuadoras son negativos y la salida aporta positivamente. La entrada es mayor con MP que con FHK.",
     "uso": "La jerarquía de métodos no es universal. Separar resultados empíricos y propiedades de las referencias.",
     "url": "https://doi.org/10.24187/ecostat.2019.507d.1979",
-    "descarga": "https://www.insee.fr/en/statistiques/fichier/4173215/507-508_Ben-Hassine-EN.pdf"
+    "descarga": "https://www.insee.fr/en/statistiques/fichier/4173215/507-508_Ben-Hassine-EN.pdf",
+    "citada": true
   },
   {
     "id": "song2021",
@@ -136,12 +143,13 @@
     "periodo": "1991-1997; 2002-2007; 2012-2017",
     "metodo": "Melitz-Polanec y diferencias en diferencias",
     "medida": "PTF de plantas; ponderación por valor agregado",
-    "lectura": "Artículo abierto: introducción, método y resultados",
+    "lectura": "Método y cuadros 1-3",
     "localizador": "Secciones II-III",
     "hallazgo": "La salida de plantas de baja productividad contribuye positivamente a la PTF. Los resultados sobre apertura varían entre periodos.",
     "uso": "Contraste del margen de salida, sin inferir beneficios sociales netos de cierres en Colombia.",
     "url": "https://doi.org/10.23895/kdijep.2021.43.1.53",
-    "descarga": null
+    "descarga": "https://koreascience.kr/article/JAKO202107861294397.pdf",
+    "citada": true
   },
   {
     "id": "eslava2004",
@@ -154,30 +162,32 @@
     "periodo": "1982-1998",
     "metodo": "Antecedente o contraste; no se presenta como aplicación DOPD pura",
     "medida": "Productividad empresarial; no directamente equiparable a nuestro índice",
-    "lectura": "Resumen institucional; publicación verificada; no lectura integral",
+    "lectura": "Resumen e introducción; copia local: documento de trabajo NBER 10367 (2004)",
     "localizador": "Resumen y secciones indicadas en lectura",
     "hallazgo": "La mejora de productividad asociada a las reformas incluye reasignación hacia productores más productivos.",
     "uso": "Interpretar mecanismos y orientar pruebas; no trasladar magnitudes ni efectos causales.",
     "url": "https://www.nber.org/papers/w10367",
-    "descarga": null
+    "descarga": "https://www.nber.org/system/files/working_papers/w10367/w10367.pdf",
+    "citada": true
   },
   {
     "id": "eslava2006",
     "autores": "Eslava, Marcela; Haltiwanger, John; Kugler, Adriana; Kugler, Maurice",
     "anio": 2006,
     "titulo": "Plant Turnover and Structural Reforms in Colombia",
-    "publicacion": "IMF Staff Papers, 53, número especial",
+    "publicacion": "IMF Staff Papers, 53 (número especial), 58-75",
     "tipo": "Artículo publicado",
     "pais": "Colombia",
     "periodo": "1982-1998",
-    "metodo": "Antecedente o contraste; no se presenta como aplicación DOPD pura",
-    "medida": "Productividad empresarial; no directamente equiparable a nuestro índice",
-    "lectura": "Resumen y primera página del artículo institucional",
-    "localizador": "Resumen y secciones indicadas en lectura",
-    "hallazgo": "Mayor productividad y demanda y menores costos reducen la probabilidad de salida. Entrada y salida contribuyen a la mejora agregada.",
+    "metodo": "Olley-Pakes de corte transversal; probit de salida",
+    "medida": "PTF física de plantas; pesos de producción",
+    "lectura": "Texto completo; secciones III-IV y cuadros 5-6",
+    "localizador": "Cuadro 6, página 72",
+    "hallazgo": "La productividad de la industria promedio sube 30 puntos log en 1982-1998; 21 por la covarianza, que crece sobre todo después de las reformas.",
     "uso": "Interpretar mecanismos y orientar pruebas; no trasladar magnitudes ni efectos causales.",
     "url": "https://www.imf.org/external/pubs/ft/staffp/2006/03/eslava.htm",
-    "descarga": null
+    "descarga": "https://www.imf.org/external/pubs/ft/staffp/2006/03/pdf/eslava.pdf",
+    "citada": true
   },
   {
     "id": "foster2001",
@@ -190,12 +200,13 @@
     "periodo": "Varios periodos e industrias",
     "metodo": "Antecedente o contraste; no se presenta como aplicación DOPD pura",
     "medida": "Productividad empresarial; no directamente equiparable a nuestro índice",
-    "lectura": "Resumen NBER y discusión del capítulo, página 312",
+    "lectura": "Conclusiones del capítulo (sección 8.7)",
     "localizador": "Resumen y secciones indicadas en lectura",
     "hallazgo": "Los aportes de reasignación y entrada neta dependen del sector, del ciclo y del horizonte de medición.",
     "uso": "Interpretar mecanismos y orientar pruebas; no trasladar magnitudes ni efectos causales.",
     "url": "https://www.nber.org/books-and-chapters/new-developments-productivity-analysis/aggregate-productivity-growth-lessons-microeconomic-evidence",
-    "descarga": null
+    "descarga": "https://www.nber.org/system/files/chapters/c10129/c10129.pdf",
+    "citada": true
   },
   {
     "id": "pancost2022",
@@ -208,12 +219,13 @@
     "periodo": "1977-2012",
     "metodo": "Antecedente o contraste; no se presenta como aplicación DOPD pura",
     "medida": "Productividad empresarial; no directamente equiparable a nuestro índice",
-    "lectura": "Resumen institucional; no lectura integral",
+    "lectura": "Resumen e introducción",
     "localizador": "Resumen y secciones indicadas en lectura",
     "hallazgo": "La medición empresarial altera la descomposición; encuentran predominio de mejoras internas y un papel de la salida en la reasignación.",
     "uso": "Interpretar mecanismos y orientar pruebas; no trasladar magnitudes ni efectos causales.",
     "url": "https://www.census.gov/library/working-papers/2022/adrm/CES-WP-22-25.html",
-    "descarga": null
+    "descarga": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
+    "citada": true
   },
   {
     "id": "olley1996",
@@ -226,12 +238,13 @@
     "periodo": "Equipos de telecomunicaciones",
     "metodo": "OP: media y covarianza; estimación de función de producción",
     "medida": "PTF de plantas",
-    "lectura": "Resumen NBER y registro de publicación",
+    "lectura": "Resumen e introducción; copia local: documento de trabajo NBER 3977 (1992)",
     "localizador": "Resumen NBER y registro de publicación",
     "hallazgo": "La reasignación hacia plantas más productivas acompaña el aumento agregado posterior a la desregulación.",
     "uso": "Ver cuadro comparativo: distinguir resultado, interpretación y alcance.",
     "url": "https://www.nber.org/papers/w3977",
-    "descarga": null
+    "descarga": "https://www.nber.org/system/files/working_papers/w3977/w3977.pdf",
+    "citada": true
   },
   {
     "id": "griliches1995",
@@ -244,12 +257,13 @@
     "periodo": "1979-1988",
     "metodo": "GR",
     "medida": "PTF industrial",
-    "lectura": "Resumen editorial",
+    "lectura": "Resumen e introducción; copia local: documento de trabajo NBER 4059 (1992), titulado Productivity and Firm Turnover in Israeli Industry",
     "localizador": "Resumen editorial",
     "hallazgo": "Predomina la mejora interna; las futuras salientes presentan menor productividad varios años antes de salir.",
     "uso": "Ver cuadro comparativo: distinguir resultado, interpretación y alcance.",
     "url": "https://www.sciencedirect.com/science/article/pii/030440769401601U",
-    "descarga": null
+    "descarga": "https://www.nber.org/system/files/working_papers/w4059/w4059.pdf",
+    "citada": true
   },
   {
     "id": "bartelsman2013",
@@ -262,12 +276,13 @@
     "periodo": "Comparación internacional",
     "metodo": "Covarianza tamaño-productividad y modelo de distorsiones",
     "medida": "Productividad empresarial",
-    "lectura": "Resumen editorial y primera página del artículo",
+    "lectura": "Resumen; copia local: documento de trabajo NBER 15490 (2009)",
     "localizador": "Resumen editorial y primera página del artículo",
     "hallazgo": "La covarianza entre tamaño y productividad difiere sistemáticamente entre países.",
     "uso": "Ver cuadro comparativo: distinguir resultado, interpretación y alcance.",
     "url": "https://www.aeaweb.org/articles?id=10.1257/aer.103.1.305",
-    "descarga": null
+    "descarga": "https://www.nber.org/system/files/working_papers/w15490/w15490.pdf",
+    "citada": true
   },
   {
     "id": "mexico2021",
@@ -280,12 +295,13 @@
     "periodo": "1993-2018; censos quinquenales",
     "metodo": "MP, capítulo 3",
     "medida": "PTF; agregación de industrias ponderada por valor agregado",
-    "lectura": "Capítulo 3, figura 3.3; anexo 3A consultado parcialmente",
+    "lectura": "Capítulo 3, figura 3.3 y texto asociado",
     "localizador": "Capítulo 3, figura 3.3; anexo 3A consultado parcialmente",
     "hallazgo": "Los cambios entre sobrevivientes dominan y la reasignación contribuye negativamente de forma persistente.",
     "uso": "Ver cuadro comparativo: distinguir resultado, interpretación y alcance.",
     "url": "https://documents1.worldbank.org/curated/en/099100103252224294/pdf/P17082908942250380867901fba9060dcbc.pdf",
-    "descarga": null
+    "descarga": "https://documents1.worldbank.org/curated/en/099100103252224294/pdf/P17082908942250380867901fba9060dcbc.pdf",
+    "citada": true
   },
   {
     "id": "colombia2024",
@@ -295,15 +311,16 @@
     "publicacion": "IMF Country Report 24/83; capítulo sobre productividad",
     "tipo": "Informe institucional",
     "pais": "Colombia",
-    "periodo": "Incluye 2005-2015; Orbis",
+    "periodo": "2005-2019",
     "metodo": "MP y ejercicio separado de Hsieh-Klenow",
-    "medida": "PTF empresarial",
-    "lectura": "Resumen institucional, sección de descomposición y notas visibles en versión web",
-    "localizador": "Resumen institucional, sección de descomposición y notas visibles en versión web",
-    "hallazgo": "La reasignación amortigua la debilidad manufacturera; en minería domina la caída interna.",
+    "medida": "PTF empresarial (Orbis); pesos de producción o valor agregado",
+    "lectura": "Capítulo Unpacking Low Productivity in Colombia, secciones A-B",
+    "localizador": "Páginas 3-6; gráfico de descomposición sectorial",
+    "hallazgo": "Manufactura: reasignación positiva 2005-2015, luego domina la caída interna; PTF manufacturera unos 7% abajo en 2019. Minería: caída interna. Entrada casi nula; salida aporta.",
     "uso": "Ver cuadro comparativo: distinguir resultado, interpretación y alcance.",
     "url": "https://www.elibrary.imf.org/view/journals/002/2024/083/article-A001-en.xml",
-    "descarga": null
+    "descarga": "https://www.imf.org/-/media/files/publications/cr/2024/english/1colea2024002.pdf",
+    "citada": true
   },
   {
     "id": "portugal2022",
@@ -315,13 +332,14 @@
     "pais": "Portugal",
     "periodo": "2008-2012 y 2013-2017",
     "metodo": "MP; PTF Levinsohn-Petrin",
-    "medida": "PTF; pesos de valor agregado; Orbis",
-    "lectura": "Resultados y notas técnicas del capítulo web",
-    "localizador": "Resultados y notas técnicas del capítulo web",
-    "hallazgo": "La PTF de microempresas y pymes pasa de caída a recuperación; la entrada resta por composición de tamaños.",
+    "medida": "PTF Levinsohn-Petrin; micro y pymes; Orbis",
+    "lectura": "Sección sobre dinamismo empresarial (párrafo 15) y notas técnicas",
+    "localizador": "Páginas 11 y 17",
+    "hallazgo": "Salida +0,33 y +0,15 puntos por año; la entrada resta por composición de tamaños; en 2013-2017 sobrevivientes casi +1 punto por año, dos tercios internos.",
     "uso": "Ver cuadro comparativo: distinguir resultado, interpretación y alcance.",
     "url": "https://www.elibrary.imf.org/view/journals/002/2022/204/article-A001-en.xml",
-    "descarga": null
+    "descarga": "https://imf.org/-/media/Files/Publications/CR/2022/English/1PRTEA2022002.ashx",
+    "citada": true
   },
   {
     "id": "harris2019",
@@ -334,12 +352,13 @@
     "periodo": "1973-2012; descomposición 1994-2012",
     "metodo": "MP y FHK",
     "medida": "PTF de plantas; pesos de producción bruta real",
-    "lectura": "Versión de autor: resumen, ecuaciones y tabla 4; publicación verificada en Durham",
-    "localizador": "Versión de autor: resumen, ecuaciones y tabla 4; publicación verificada en Durham",
-    "hallazgo": "En 1994-2012 la covarianza positiva compensa una media negativa; entrada y salida aportan positivamente.",
+    "lectura": "Versión aceptada del autor: secciones 4-5 y cuadros 2-4",
+    "localizador": "Cuadro 3, página 32",
+    "hallazgo": "Con DOPD: 1994-2012 total 1,46%/año; interno -0,48; reasignación 1,34; entrada 0,54; salida 0,06. FHK da 1,06 a la entrada.",
     "uso": "Ver cuadro comparativo: distinguir resultado, interpretación y alcance.",
     "url": "https://doi.org/10.1177/002795011924700112",
-    "descarga": null
+    "descarga": "https://durham-repository.worktribe.com/OutputFile/1351308",
+    "citada": true
   },
   {
     "id": "opce2024",
@@ -357,6 +376,45 @@
     "hallazgo": "Separa contribuciones por grupos fijando su pertenencia para no confundir cambios de grupo con entrada y salida.",
     "uso": "Ver cuadro comparativo: distinguir resultado, interpretación y alcance.",
     "url": "https://www.fbbva.es/wp-content/uploads/2025/01/DE_2025_productividad_espana_motores_de_cambio_informe_opce_2024_version_preliminar.pdf",
-    "descarga": null
+    "descarga": "https://www.fbbva.es/wp-content/uploads/2025/01/DE_2025_productividad_espana_motores_de_cambio_informe_opce_2024_version_preliminar.pdf",
+    "citada": false
+  },
+  {
+    "id": "fentanes2024",
+    "autores": "Fentanes, Oscar; Levy, Santiago",
+    "anio": 2024,
+    "titulo": "Dysfunctional Firm Dynamics and Mexico's Dismal Productivity Performance",
+    "publicacion": "Economía LACEA Journal, 23(1), 283-310",
+    "tipo": "Artículo publicado",
+    "pais": "México",
+    "periodo": "1998-2018",
+    "metodo": "Lógica DOPD por grupos formal e informal",
+    "medida": "PTF; pesos por uso de factores",
+    "lectura": "Texto: sección 6 y cuadros 6-8",
+    "localizador": "Sección 6.3; cuadro 7",
+    "hallazgo": "La PTF cae 7,4 puntos: salida +35,7; sobrevivientes -4,4; entrada -38,7, sobre todo informal.",
+    "uso": "Papel de la informalidad y de la selección en la entrada.",
+    "url": "https://doi.org/10.31389/eco.461",
+    "descarga": "https://storage.googleapis.com/jnl-lse-j-elaceaj-files/journals/1/articles/461/6718bff9474e0.pdf",
+    "citada": true
+  },
+  {
+    "id": "ecuador2024",
+    "autores": "González Amador, Christian Yves; Velasco, Julio; Miranda, Juan José",
+    "anio": 2024,
+    "titulo": "Ecuador: Crecimiento resiliente para un futuro mejor",
+    "publicacion": "Banco Mundial",
+    "tipo": "Informe institucional",
+    "pais": "Ecuador",
+    "periodo": "2013-2020",
+    "metodo": "Melitz-Polanec más reasignación entre sectores",
+    "medida": "La nota del gráfico no la precisa",
+    "lectura": "Gráfico 7 y texto que lo acompaña; no informe completo",
+    "localizador": "Páginas impresas 41-42; gráfico 7",
+    "hallazgo": "La reasignación entre empresas es negativa en la mayoría de años; entrada y salida pequeñas.",
+    "uso": "Comparador regional cualitativo.",
+    "url": "https://documents1.worldbank.org/curated/en/099050924131536292/pdf/P17797312cbabc01b189011ce0839cba821.pdf",
+    "descarga": "https://documents1.worldbank.org/curated/en/099050924131536292/pdf/P17797312cbabc01b189011ce0839cba821.pdf",
+    "citada": true
   }
 ]

@@ -8,10 +8,10 @@
 - **Periodo:** 1993-2018; censos quinquenales
 - **Metodo:** MP, capítulo 3
 - **Medida:** PTF; agregación de industrias ponderada por valor agregado
-- **Lectura:** Capítulo 3, figura 3.3; anexo 3A consultado parcialmente
+- **Lectura:** Capítulo 3, figura 3.3 y texto asociado
 - **Localizador:** Capítulo 3, figura 3.3; anexo 3A consultado parcialmente
 - **Hallazgo:** Los cambios entre sobrevivientes dominan y la reasignación contribuye negativamente de forma persistente.
 - **Uso:** Ver cuadro comparativo: distinguir resultado, interpretación y alcance.
 - **Url:** https://documents1.worldbank.org/curated/en/099100103252224294/pdf/P17082908942250380867901fba9060dcbc.pdf
 
-Consulta: 22 de noviembre de 2026. Síntesis propia; no transcripción.
+Consulta: noviembre de 2026. Síntesis propia; no transcripción.

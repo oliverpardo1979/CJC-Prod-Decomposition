@@ -1,0 +1,35 @@
+\section{Dentro de las empresas formales: de dónde viene el cambio}\label{sec:descomp}
+\subsection{Empresas muy distintas dentro de un mismo sector}
+Incluso dentro del segmento formal, las empresas son muy diferentes. En 2024, la empresa industrial del percentil 90 producía por trabajador 10,6 veces lo que producía la del percentil 10; en comercio la relación era 9,0 y en servicios 8,3 (figura~\ref{fig:reasig}, panel A). En la industria, la brecha casi no cambia si se compara solo a empresas de la misma rama a cuatro dígitos (8,2 veces). Con diferencias tan grandes, el peso que tenga cada empresa en el empleo importa para el resultado agregado.
+
+\subsection{Cómo separamos el cambio}
+Medimos la productividad de cada empresa como el logaritmo del valor agregado real por trabajador y la agregamos con un promedio ponderado por empleo. Luego separamos el cambio entre dos años con la descomposición de Melitz y Polanec (2015) en cuatro aportes:
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item \textbf{Dentro de las empresas:} cambio de la productividad promedio de las empresas que están al inicio y al final, contando igual a cada una.
+\item \textbf{Reasignación entre empresas:} cambio en la relación entre productividad y participación en el empleo de esas mismas empresas. Es positivo si las más productivas ganan peso.
+\item \textbf{Entrada:} diferencia entre las empresas que aparecen en la encuesta y las que permanecen. Es positivo si las nuevas son más productivas.
+\item \textbf{Salida:} diferencia entre las empresas que permanecen y las que dejan de aparecer. Es positivo si las que salen eran menos productivas.
+\end{itemize}
+Los cuatro aportes suman exactamente el cambio total. Usamos la EAM (industria), la EAC (comercio) y la EAS (servicios), con la empresa como unidad, y comparamos ventanas de cuatro o cinco años. La entrada y la salida se refieren a la muestra de cada encuesta: incluyen empresas que cruzan sus umbrales de cobertura, no solo nacimientos y cierres.
+
+\subsection{Resultados}
+\begin{table}[H]\centering\small
+\caption{Descomposición del cambio de la productividad laboral (puntos logarítmicos × 100)}\label{tab:resultados}
+\input{Paper/sections/melitz_polanec/CuadroResultados}
+\fuente{DANE, EAM, EAC y EAS; cálculos del CJC. Media: cambio dentro de las empresas. Cov.: reasignación entre sobrevivientes. Los cuatro aportes suman el total. En comercio no se pueden seguir las empresas entre 2019 y 2020 porque cambia el identificador.}
+\end{table}
+
+\textbf{Industria.} El indicador sube 8,2 puntos logarítmicos en 2010--2015, 10,7 en 2015--2019 y 10,4 en 2019--2024, pero el cambio dentro de las empresas es negativo en las tres ventanas: la empresa industrial promedio que permanece no mejora. El aumento viene de la reasignación entre sobrevivientes (6,4, 12,1 y 7,5 puntos) y de la salida de empresas menos productivas (3,6, 5,5 y 3,8). La entrada resta un poco: las empresas que llegan a la encuesta son menos productivas que las que ya estaban.
+
+\begin{figure}[H]\centering\includegraphics[width=.86\linewidth]{melitz_polanec/boletin_componentes_EAM.pdf}
+\caption{Industria: aportes al cambio de la productividad}\fuente{DANE, EAM e índice de precios del productor; cálculos del CJC. Puntos logarítmicos × 100.}\end{figure}
+
+\textbf{Servicios.} El indicador sube 3,5, 6,4 y 13,4 puntos. En 2019--2024, a diferencia de la industria, la empresa promedio sí mejora (8,4 puntos) y la reasignación suma otros 6,9. La entrada resta 3,7 puntos.
+
+\textbf{Comercio.} Entre 2015 y 2019 el indicador cae 0,9 puntos porque la caída dentro de las empresas ($-$10,9) supera la reasignación y la salida. Entre 2020 y 2024 sube 8,7 puntos y los cuatro aportes son positivos, pero esta ventana empieza en pandemia y no se puede enlazar con 2019.
+
+\begin{figure}[H]\centering\includegraphics[width=.86\linewidth]{melitz_polanec/boletin_componentes_EAS.pdf}
+\caption{Servicios: aportes al cambio de la productividad}\fuente{DANE, EAS y PIB departamental (deflactor implícito de los servicios); cálculos del CJC. Puntos logarítmicos × 100.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=.86\linewidth]{melitz_polanec/boletin_componentes_EAC.pdf}
+\caption{Comercio: aportes al cambio de la productividad}\fuente{DANE, EAC y PIB departamental (deflactor implícito de comercio, transporte y alojamiento); cálculos del CJC. Puntos logarítmicos × 100. La ventana 2020--2024 no se enlaza con 2019 por el cambio de identificador.}\end{figure}

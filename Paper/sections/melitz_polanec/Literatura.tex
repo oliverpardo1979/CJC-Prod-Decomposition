@@ -1,28 +1,214 @@
-\section{Revisión de literatura}
-La productividad agregada puede mejorar porque las empresas producen mejor, porque las más productivas ganan peso o porque cambia el conjunto de productores. La revisión compara qué parte de esa historia identifica cada método y qué encuentran sus aplicaciones. Reúne veinte referencias formales; no todas aplican Melitz--Polanec ni todas utilizan la misma medida de productividad.
+\section{Revisión de literatura}\label{anx:literatura}
+La productividad de un sector puede subir porque sus empresas producen más con lo que tienen, porque las más productivas ganan participación o porque cambia el conjunto de empresas. Este anexo explica cómo se separan esas fuentes, cómo se lee cada resultado y qué se ha encontrado en Colombia y en otros países.
 
-La descomposición distingue cuatro fuentes: el cambio dentro de las empresas que permanecen, la reasignación entre ellas y las diferencias de productividad asociadas a entradas y salidas. La literatura ayuda a entender qué significa cada aporte y por qué sus resultados varían entre países.
+\subsection{Productividad agregada: un promedio ponderado}
+En esta literatura, la productividad agregada del año $t$ es un promedio de la productividad de cada empresa, $\varphi_{it}$, ponderado por su participación en el sector, $s_{it}$:
+\begin{equation}
+\Phi_t=\sum_i s_{it}\,\varphi_{it},\qquad s_{it}\geq 0,\quad \sum_i s_{it}=1.
+\end{equation}
+La medida $\varphi_{it}$ puede ser productividad laboral o productividad total de los factores (PTF), usualmente en logaritmos. El peso $s_{it}$ puede ser la participación en el empleo, las ventas, el valor agregado o el uso de factores. El método no impone esas decisiones, pero los resultados dependen de ellas. Con logaritmos, $\Phi_t$ es el promedio de los logaritmos y no el logaritmo del valor agregado total por trabajador. Melitz y Polanec (2015) presentan en su apéndice una versión con la productividad en niveles.
 
-\subsection{Qué mide cada componente}
-\textbf{Cambio dentro de las empresas.} Compara la productividad media de las empresas presentes al inicio y al final, dando el mismo peso a cada una. Un aporte positivo indica que esa media aumentó; uno negativo, que disminuyó.
+\subsection{El punto de partida: Olley y Pakes}
+Olley y Pakes (1996) muestran que el promedio ponderado de un año puede escribirse como la suma de dos términos:
+\begin{equation}
+\Phi_t=\bar{\varphi}_t+\underbrace{\sum_i\left(s_{it}-\bar{s}_t\right)\left(\varphi_{it}-\bar{\varphi}_t\right)}_{\mathrm{cov}_t}.
+\end{equation}
+El primero, $\bar{\varphi}_t$, es el promedio simple: cuenta igual a cada empresa. El segundo, llamado covarianza, es positivo y mayor cuando las empresas más productivas concentran una mayor participación. En su estudio de la industria de equipos de telecomunicaciones de Estados Unidos, la productividad creció más rápido después de la desregulación sin que aumentara el crecimiento promedio de las plantas; la explicación fue el traslado de capital hacia las más productivas. La descomposición original, sin embargo, no separa el aporte de las empresas que entran y salen.
 
-\textbf{Reasignación entre empresas.} Indica si las empresas más productivas aumentaron su peso relativo frente a las menos productivas. Un aporte positivo señala que la asociación entre productividad y participación se fortaleció; uno negativo, que se debilitó. Olley y Pakes (1996) establecieron esta separación entre productividad media y composición; Melitz y Polanec (2015) la extendieron para incorporar entradas y salidas.
+\subsection{La extensión de Melitz y Polanec}
+Entre un año inicial (1) y uno final (2), Melitz y Polanec (2015) distinguen tres grupos: \textbf{sobrevivientes} ($S$), presentes en ambos años; \textbf{entrantes} ($E$), presentes solo al final; y \textbf{salientes} ($X$), presentes solo al inicio. Para cada grupo $G$ calculan su participación total, $s_{Gt}$, y su productividad promedio ponderada, $\Phi_{Gt}$. Luego aplican Olley y Pakes a las sobrevivientes:
+\begin{equation}
+\Delta\Phi=\underbrace{\Delta\bar{\varphi}_S}_{\text{dentro}}+\underbrace{\Delta\mathrm{cov}_S}_{\text{reasignación}}+\underbrace{s_{E2}\left(\Phi_{E2}-\Phi_{S2}\right)}_{\text{entrada}}+\underbrace{s_{X1}\left(\Phi_{S1}-\Phi_{X1}\right)}_{\text{salida}}.
+\end{equation}
+Este método se conoce como descomposición dinámica de Olley--Pakes (DOPD). Los cuatro términos suman exactamente el cambio total.
 
-\textbf{Entrada y salida.} La entrada compara a las empresas nuevas en la muestra con las que permanecen al final. La salida compara a las que permanecen con las que dejan de observarse, usando su productividad al inicio. Así, una entrada negativa indica que las entrantes tenían menor productividad que las sobrevivientes; una salida positiva, que las salientes tenían menor productividad que quienes permanecieron. Griliches y Regev (1995), Foster, Haltiwanger y Krizan (2001) y Melitz y Polanec (2015) muestran que la magnitud de estos aportes depende del método y del horizonte.
+\begin{table}[H]\centering\footnotesize
+\caption{Cómo leer los cuatro componentes}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{2.3cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Componente & Qué compara & Es positivo cuando & Qué no permite concluir \\
+\midrule
+Dentro & Promedio simple de las sobrevivientes al final y al inicio & La empresa sobreviviente promedio mejora & Que todas las empresas mejoraron, o que la mejora es solo técnica \\
+\addlinespace
+Reasignación & Covarianza entre participación y productividad de las sobrevivientes & Se fortalece la relación entre tamaño y productividad & Que hubo trabajadores moviéndose de una empresa a otra \\
+\addlinespace
+Entrada & Entrantes y sobrevivientes en el año final & Las entrantes son más productivas que las sobrevivientes & Que crear empresas es bueno o malo en sí mismo \\
+\addlinespace
+Salida & Sobrevivientes y salientes en el año inicial & Las salientes eran menos productivas que las sobrevivientes & Que las empresas cerraron: pueden haber dejado de observarse \\
+\bottomrule
+\end{tabularx}
+\fuente{Elaboración propia a partir de Melitz y Polanec (2015). La última columna recoge precauciones de lectura.}
+\end{table}
 
-\subsection{La evidencia cambia entre países y periodos}
-En Colombia, Eslava et al. (2004, 2006) encuentran que la reasignación y la salida de plantas menos productivas contribuyeron a aumentos de productividad tras las reformas de los años noventa. Para un periodo más reciente, el Banco Mundial (2024) atribuye un papel importante al cambio dentro de las empresas manufactureras; el FMI (2024), usando PTF y Orbis, encuentra que la reasignación amortigua la debilidad interna en manufactura y agricultura.
+La covarianza puede aumentar porque las participaciones se desplazan hacia las empresas más productivas, pero también porque las empresas que ya eran grandes elevan su productividad más que las demás. Además, los aportes de entrada y salida dependen de dos cosas: la brecha de productividad frente a las sobrevivientes y el peso del grupo. Una brecha grande en un grupo pequeño aporta poco. La descomposición es contable: describe de dónde viene el cambio, no qué lo causó.
 
-En Chile, el diagnóstico de IFC (2022) encuentra para 2010--2015 una media negativa, reasignación positiva, entrada negativa y salida positiva. Los mismos signos aparecen en nuestra EAM para ese periodo. El parecido sugiere una pregunta común: cómo puede aumentar el agregado cuando la productividad media de las empresas existentes cae. En ambos casos la composición contribuye a explicarlo, aunque Chile mide PTF y pondera por ventas, mientras nuestro ejercicio mide productividad laboral y pondera por empleo.
+\subsection{Por qué importa el método}
+Antes de la DOPD, las descomposiciones más usadas eran las de Griliches y Regev (1995), GR, y Foster, Haltiwanger y Krizan (2001), FHK. Ambas siguen la productividad y la participación de cada empresa y comparan a los tres grupos con una misma referencia: GR usa el promedio de $\Phi_1$ y $\Phi_2$, y FHK usa $\Phi_1$. La DOPD usa una referencia distinta para cada grupo: las entrantes se comparan con las sobrevivientes del año en que entran, y las salientes, con las sobrevivientes del año en que todavía operaban.
 
-México ofrece un contraste. Iacovone et al. (2021) encuentran que los cambios entre empresas sobrevivientes dominan y que la reasignación reduce la productividad agregada durante buena parte de 1993--2018. En servicios de Portugal, el FMI (2022) documenta una entrada negativa asociada a diferencias de tamaño: las nuevas microempresas pueden elevar el promedio dentro de su grupo y, aun así, estar por debajo de las pymes sobrevivientes. Estos casos ayudan a leer los signos de Colombia sin asumir que sean universales.
+La diferencia se ve en un ejemplo de Melitz y Polanec. Suponga que todas las empresas tienen la misma productividad y que esta crece a una tasa $\gamma$. Aunque haya entradas y salidas, estas no cambian el crecimiento, y la DOPD les asigna cero. GR les asigna $s_E\gamma/2$ y $s_X\gamma/2$; FHK asigna $s_E\gamma$ a la entrada y cero a la salida. En una economía cuya productividad crece, las referencias de GR y FHK quedan por debajo de $\Phi_{S2}$ y tienden a sobrestimar el aporte de la entrada. En general, el signo del sesgo no está determinado de antemano.
 
-Otros estudios refuerzan la importancia del contexto. En Israel, Griliches y Regev (1995) encuentran que predomina el cambio dentro de las empresas. En el Reino Unido, Harris y Moffat (2019) muestran que la reasignación compensó una media negativa en la manufactura. Ben Hassine (2019) encuentra que la contribución atribuida a la entrada varía según se use MP, GR o FHK. Song (2021) documenta una contribución positiva de la salida de plantas menos productivas en Corea.
+\subsubsection*{La aplicación original: Eslovenia, 1995--2000}
+Los autores usan todas las empresas manufactureras eslovenas con al menos un empleado, capital y valor agregado positivos, en un periodo de fuerte crecimiento posterior a las reformas.
 
-\subsection{Qué aporta esta evidencia al caso colombiano}
-La literatura permite interpretar los resultados del boletín en tres pasos. Primero, el resultado industrial —aumento agregado con cambio interno negativo— también aparece en Chile y el Reino Unido. Segundo, la evidencia de México e Israel recuerda que la reasignación puede ser negativa o pequeña; no es una ley general que las empresas productivas ganen peso. Tercero, el contraste entre Banco Mundial (2024) y nuestro resultado industrial exige revisar la unidad de observación, el periodo y el procesamiento antes de proponer una explicación económica.
+\begin{table}[H]\centering\small
+\caption{Eslovenia, manufactura, 1995--2000: tres métodos sobre los mismos datos}
+\begin{tabular}{lrrrcrrr}
+\toprule
+ & \multicolumn{3}{c}{Productividad laboral} & & \multicolumn{3}{c}{PTF} \\
+\cmidrule{2-4}\cmidrule{6-8}
+Aporte & GR & FHK & DOPD & & GR & FHK & DOPD \\
+\midrule
+Sobrevivientes & 34,65 & 34,47 & 44,90 & & 24,42 & 28,02 & 35,58 \\
+Entrantes & 4,08 & 9,90 & $-$2,25 & & 6,11 & 10,13 & 2,64 \\
+Salientes & 11,60 & 5,96 & 7,68 & & 2,97 & $-$0,35 & $-$0,41 \\
+\midrule
+Cambio total & 50,33 & 50,33 & 50,33 & & 37,82 & 37,82 & 37,82 \\
+\bottomrule
+\end{tabular}
+\fuente{Melitz y Polanec (2015), cuadro 3. Puntos logarítmicos. Productividad laboral ponderada por empleo; PTF ponderada por valor agregado nominal.}
+\end{table}
 
-Las comparaciones numéricas requieren igualar la medida de productividad, los pesos, la unidad observada, el periodo y la cobertura. Los resultados de estudios con PTF no son directamente equivalentes a los de productividad laboral. Además, la contribución contable describe el cambio observado; por sí sola no identifica sus causas.
+Dentro del aporte de las sobrevivientes en productividad laboral, el cambio del promedio simple representa el 73\,\% y la covarianza el 27\,\% con la DOPD, lo que equivale a unos 33 y 12 puntos (cálculo propio con los cuadros 3 y 5). Los autores destacan que la reasignación entre sobrevivientes resulta más de dos veces mayor que con GR o FHK. También que el aporte de la entrada crece con el horizonte en GR y FHK, mientras en la DOPD se mantiene estable: levemente negativo en productividad laboral y levemente positivo en PTF.
 
-\textbf{Fuentes y alcance.} Esta revisión reúne veinte referencias formales. Algunas se consultaron mediante sus textos completos y otras mediante resúmenes o secciones específicas; las fichas de Literatura detallan ese alcance. Brown et al. (2018) se usa solo como contexto regional por acceso parcial. La revisión es dirigida y puede ampliarse en las siguientes etapas.
-\clearpage
+Otros trabajos que comparan métodos con los mismos datos confirman el patrón en parte. En la manufactura del Reino Unido, 1994--2012, FHK atribuye a la entrada 1,06 puntos por año y la DOPD 0,54; la DOPD asigna en cambio 1,34 puntos a la reasignación entre sobrevivientes, frente a 0,45 con FHK (Harris y Moffat, 2019). En Francia, para 2008--2012, ocurre lo contrario: la entrada es mayor con la DOPD que con FHK (0,04 frente a 0,02 puntos por año) (Ben Hassine, 2019). El sesgo que señalan Melitz y Polanec aparece cuando las sobrevivientes mejoran, como en Eslovenia y el Reino Unido, pero no es una regla.
+
+\subsection{Qué enseña la literatura de descomposiciones}
+Los trabajos anteriores y posteriores a la DOPD dejan cuatro advertencias. No todos usan este método, por lo que sus cifras no se comparan directamente.
+\begin{itemize}[leftmargin=*,itemsep=3pt]
+\item \textbf{La mejora interna puede dominar.} En la industria de Israel, 1979--1988, Griliches y Regev (1995) encuentran que la mayor parte del crecimiento viene de cambios dentro de las empresas y que las que luego salen ya eran menos productivas años antes.
+\item \textbf{El horizonte, el ciclo y el sector importan.} Foster et al. (2001) muestran que el aporte de la reasignación varía en el tiempo y entre industrias, y que el peso de la entrada neta es mayor en ventanas de cinco o diez años que en cambios anuales.
+\item \textbf{La asignación difiere entre países.} Con estadísticas armonizadas, Bartelsman et al. (2013) encuentran que la covarianza entre tamaño y productividad dentro de cada industria varía bastante entre países, y la relacionan con distorsiones que enfrentan las empresas.
+\item \textbf{La medición puede cambiar el diagnóstico.} Con la manufactura de Estados Unidos, 1977--2012, Pancost y Yeh (2022) encuentran que incluso el signo de la covarianza depende de cómo se estima la función de producción. En el crecimiento, observan que predomina la mejora interna y que la reasignación proviene sobre todo de la salida de empresas poco productivas.
+\end{itemize}
+
+\subsection{Evidencia para Colombia}
+Con datos de plantas manufactureras de 1982--1998, Eslava et al. (2004) asocian las reformas de comienzos de los noventa con un aumento de la productividad impulsado por el traslado de actividad desde negocios de baja productividad hacia los de alta productividad. Usan la PTF y la descomposición de Olley--Pakes de corte transversal, sin separar entrada y salida. Con los mismos datos, Eslava et al. (2006) calculan que la productividad de la industria promedio subió 30 puntos logarítmicos entre 1982 y 1998, y que 21 de ellos se explican por el aumento de la covarianza entre participación y productividad. El promedio simple subió en los ochenta y bajó en los noventa; la covarianza creció sobre todo después de las reformas. Los autores también encuentran que las plantas con mayor productividad y demanda tenían menos probabilidad de salir, y que la productividad pesó más en esa decisión después de las reformas.
+
+El antecedente más cercano a este informe es el Memorando Económico del Banco Mundial (2024), que aplica la lógica de Melitz--Polanec a la productividad laboral de la EAM. Presenta cambios anuales y agrupa en \emph{reasignación} tres términos: la covarianza entre sobrevivientes, la entrada y la salida. En 2012--2020, la productividad agregada de la manufactura cambió en promedio $-$5,9\,\% anual: $-$7,9 puntos corresponden al componente interno y $+$2,0 a la reasignación. La entrada es pequeña y casi siempre negativa; la salida suele ser positiva, con un promedio cercano a 0,8 puntos. En servicios (EAS, 2010--2020), el informe también encuentra que la dinámica se explica casi por completo por el componente interno, con entrada y salida casi insignificantes. En un ejercicio con PTF basada en ingresos llega a una conclusión similar sobre el peso de ese componente. El mismo informe señala que estudios previos para Colombia, México y Perú en 2001--2011 hallaron también predominio interno.
+
+El FMI (2024) aplica Melitz--Polanec a la PTF de unas 150.000 empresas de la base Orbis, construida con estados financieros, para 2005--2019. Ese trabajo cubre también agricultura, minería y construcción, y presenta los cambios acumulados desde 2005. En la manufactura, la reasignación entre sobrevivientes mejora la PTF entre 2005 y 2015; después domina la caída de la productividad dentro de las empresas, y la PTF manufacturera termina unos 7\,\% por debajo de 2005. En minería la caída es casi toda interna; en agricultura la caída interna se compensa en parte con reasignación y salida; en construcción la mejora es interna. La entrada pesa poco en todos los sectores: menos del 10\,\% de las empresas de la muestra son nuevas, y en promedio son más pequeñas y menos productivas que las existentes. La salida sí aporta.
+
+Estos resultados difieren de los nuestros, que muestran un índice industrial creciente entre 2015 y 2019 ($+$10,7 puntos logarítmicos). La suma de los cambios anuales del Banco Mundial para 2016--2019 es negativa ($-$4,7; cálculo propio e indicativo, porque sus cifras se expresan como tasas de crecimiento). La diferencia no está solo en el reparto entre componentes: también está en el total.
+
+\begin{table}[H]\centering\footnotesize
+\caption{Industria colombiana: diferencias que deben reconciliarse}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Elemento & Banco Mundial (2024) & Este informe \\
+\midrule
+Unidad & Establecimiento, según el anexo 9 & Empresa: se agrupan sus establecimientos \\
+\addlinespace
+Comparación & Cambios de un año al siguiente & Extremos de ventanas de cuatro o cinco años \\
+\addlinespace
+Precios & Las notas de las figuras indican valor agregado en dólares deflactado con el IPC; el anexo menciona un índice de precios al productor & Pesos constantes con el índice de precios al productor industrial \\
+\addlinespace
+Presentación & Reasignación incluye entrada y salida & Cuatro componentes separados \\
+\bottomrule
+\end{tabularx}
+\fuente{Banco Mundial (2024), sección 4.3, figuras 4.6 y 4.7 y anexo 9; elaboración propia.}
+\end{table}
+
+La moneda merece atención especial. Si la productividad está en logaritmos, un deflactor o una tasa de cambio comunes a todas las empresas desplazan por igual cada $\varphi_{it}$ del año: modifican el componente interno y el total, pero no la covarianza, la entrada ni la salida. Expresar el valor agregado en dólares durante años de depreciación del peso reduciría entonces el componente interno. Esta es una hipótesis que no hemos probado; también pueden influir la unidad, las ventanas y la depuración de los datos.
+
+\subsection{Evidencia para América Latina}
+\subsubsection*{La región en conjunto}
+El FMI (2025) compara a Brasil, Colombia y México con otras regiones usando datos de Orbis, ajustados con las encuestas de empresas del Banco Mundial para corregir el sesgo hacia empresas grandes. Combina GR y Melitz--Polanec. Entre 2005 y 2019, la PTF de estos tres países cayó 0,7\,\% por año: las sobrevivientes restaron 1,5 puntos, casi todo por el componente interno ($-$1,6), mientras la reasignación entre ellas fue nula; la entrada y la salida sumaron 0,9. En las economías avanzadas de la muestra (Alemania, España y Francia), el componente interno también fue negativo ($-$1,0), pero la reasignación lo compensó ($+$1,0). El informe aclara que el resultado latinoamericano está dominado por Brasil y México.
+
+\subsubsection*{Chile}
+Un diagnóstico de la Corporación Financiera Internacional aplica Melitz--Polanec a la PTF de las plantas manufactureras, ponderada por ventas (IFC, 2022; cálculos que atribuye a García-Marín).
+
+\begin{table}[H]\centering\small
+\caption{Chile, manufactura: cambio de la PTF y sus componentes}
+\begin{tabular}{lrrrrr}
+\toprule
+Periodo & Total & Dentro & Reasignación & Entrada & Salida \\
+\midrule
+1996--2003 & 1,6 & $-$0,5 & 1,3 & 0,5 & 0,2 \\
+2003--2010 & $-$1,3 & $-$0,9 & 0,5 & $-$0,1 & $-$0,7 \\
+2010--2015 & 0,2 & $-$1,1 & 2,3 & $-$1,6 & 0,6 \\
+\bottomrule
+\end{tabular}
+\fuente{IFC (2022), cuadro 3.1; cifras originales multiplicadas por 100. El cuadro no precisa si son promedios anuales. Las sumas pueden diferir por redondeo.}
+\end{table}
+
+El componente interno es negativo en los tres periodos y la reasignación entre sobrevivientes lo compensa en parte o por completo. En 2003--2010 la salida resta porque las empresas que salieron eran más productivas; en 2010--2015 resta sobre todo la entrada. Los signos de 2010--2015 coinciden con los de nuestra industria en 2010--2015, aunque las medidas y los pesos son distintos.
+
+En un estudio sobre la competencia de las importaciones chinas, César y Falcone (2020) usan la descomposición para las industrias chilenas en 1995--2006. No encuentran un efecto sobre la PTF total de la industria; sí un aporte de la reasignación en cambios de un año y uno pequeño de la salida en cambios de tres años. Son efectos estimados de ese choque comercial, no una descomposición del crecimiento total.
+
+\subsubsection*{México}
+Iacovone et al. (2021) usan los censos económicos para descomponer la PTF dentro de cada industria y luego promedian las industrias según su valor agregado.
+
+\begin{table}[H]\centering\small
+\caption{México: cambio de la PTF y sus componentes, por quinquenio}
+\begin{tabular}{lrrrrr}
+\toprule
+Periodo & Total & Dentro & Reasignación & Entrada & Salida \\
+\midrule
+1993--1998 & $-$2,47 & $-$2,95 & $-$7,04 & 10,18 & $-$2,66 \\
+1998--2003 & 4,41 & 3,90 & $-$0,80 & 1,65 & $-$0,33 \\
+2003--2008 & $-$16,40 & $-$10,92 & $-$3,46 & 6,15 & $-$8,17 \\
+2008--2013 & $-$4,46 & $-$0,14 & $-$4,30 & 2,27 & $-$2,29 \\
+2013--2018 & 9,83 & 15,60 & $-$3,03 & 3,67 & $-$6,41 \\
+\bottomrule
+\end{tabular}
+\fuente{Iacovone et al. (2021), figura 3.3. Cifras como se publican. Las sumas pueden diferir por redondeo.}
+\end{table}
+
+La reasignación entre sobrevivientes es negativa en los cinco periodos y la salida también resta en todos: la actividad se desplazó en contra de las empresas más productivas. El componente interno cambia con el ciclo.
+
+Fentanes y Levy (2024) analizan el largo plazo, 1998--2018, con un panel censal de empresas de distintos sectores y tamaños, formales e informales. La PTF cae 7,4 puntos: las salientes aportan $+$35,7, las sobrevivientes $-$4,4 y las entrantes $-$38,7, de los cuales $-$33,3 corresponden a entrantes informales. Los autores no separan en este total el componente interno de la reasignación. Su resultado muestra que muchas empresas pequeñas y poco productivas pueden pesar mucho en conjunto.
+
+\subsubsection*{Ecuador}
+Un informe del Banco Mundial sobre Ecuador (González Amador et al., 2024) descompone los cambios anuales de 2013--2020 para empresas formales no petroleras y añade un quinto componente de reasignación entre sectores. El gráfico muestra un componente de reasignación entre empresas negativo en la mayoría de los años y aportes pequeños de entrada y salida. El informe concluye que las ineficiencias de asignación afectaron la productividad agregada. No publica las cifras en un cuadro y la nota del gráfico no precisa la medida de productividad.
+
+\subsection{Otras experiencias}
+\textbf{Francia.} Ben Hassine (2019) compara los tres métodos con la PTF de empresas de más de nueve empleados. Con la DOPD, la PTF creció 0,66\,\% anual en 2000--2007: 0,44 puntos por el componente interno, 0,10 por reasignación, 0,01 por entrada y 0,12 por salida. En 2008--2012 cayó 0,32\,\% anual: $-$0,44 internos, $-$0,24 de reasignación, 0,04 de entrada y 0,32 de salida. Después de la crisis, el aporte de la salida compensó parte de las caídas interna y de reasignación.\footnote{El artículo presenta la columna de salida con el signo contrario. Aquí se usa la convención de la ecuación (3): un aporte positivo eleva la productividad.}
+
+\textbf{Portugal.} El FMI (2022) aplica la DOPD a la PTF de micro, pequeñas y medianas empresas con datos de Orbis. La salida elevó la productividad en 2008--2012 y en 2013--2017 (0,33 y 0,15 puntos por año), porque las salientes eran claramente menos productivas. La entrada restó en ambos periodos por un efecto de composición: las nuevas microempresas eran más productivas que las microempresas existentes, pero menos que las pequeñas y medianas sobrevivientes. En 2013--2017, las sobrevivientes aportaron casi un punto por año, dos tercios por el componente interno.
+
+\textbf{Reino Unido.} Harris y Moffat (2019) descomponen la PTF de las plantas manufactureras, ponderada por producción bruta real, durante casi cuatro décadas.
+
+\begin{table}[H]\centering\small
+\caption{Reino Unido, manufactura: crecimiento anual de la PTF con la DOPD}
+\begin{tabular}{lrrrrr}
+\toprule
+Periodo & Total & Dentro & Reasignación & Entrada & Salida \\
+\midrule
+1973--1982 & $-$1,14 & $-$1,96 & 0,33 & 0,53 & $-$0,05 \\
+1982--1994 & 0,89 & $-$0,03 & 0,30 & 0,77 & $-$0,15 \\
+1994--2012 & 1,46 & $-$0,48 & 1,34 & 0,54 & 0,06 \\
+\bottomrule
+\end{tabular}
+\fuente{Harris y Moffat (2019), cuadro 3 (versión aceptada del autor). Porcentaje promedio anual. Las sumas pueden diferir por redondeo.}
+\end{table}
+
+El componente interno es negativo en los tres periodos. El repunte de 1994--2012 se explica sobre todo por la reasignación entre sobrevivientes. La salida resta en los dos primeros periodos: cerraron plantas relativamente productivas. Los autores concluyen que el crecimiento de la PTF manufacturera no se debió principalmente al cierre de plantas poco productivas.
+
+\textbf{Corea del Sur.} Song (2021) aplica el método a la PTF de plantas manufactureras con diez o más empleados, ponderada por valor agregado. No separa los dos componentes de las sobrevivientes.
+
+\begin{table}[H]\centering\small
+\caption{Corea del Sur, manufactura: cambio acumulado de la PTF}
+\begin{tabular}{lrrrr}
+\toprule
+Periodo & Total & Sobrevivientes & Entrada & Salida \\
+\midrule
+1991--1997 & 56,6 & 49,8 & $-$11,4 & 18,3 \\
+2002--2007 & 16,2 & 18,5 & $-$15,3 & 13,1 \\
+2012--2017 & 2,5 & 12,6 & $-$20,6 & 10,5 \\
+\bottomrule
+\end{tabular}
+\fuente{Song (2021), cuadros 1--3, total manufacturero; cambio frente al primer año de cada periodo, multiplicado por 100. Las sumas pueden diferir por redondeo.}
+\end{table}
+
+La salida suma y la entrada resta en los tres periodos. El freno del crecimiento coincide con un menor aporte de las sobrevivientes y una entrada más negativa.
+
+\subsection{Qué aporta esta evidencia}
+\textbf{No hay un patrón común.} La mejora interna es importante en Eslovenia y en Francia antes de la crisis. En Chile y el Reino Unido es negativa y la reasignación la compensa. En México la reasignación es negativa en todos los quinquenios.
+
+\textbf{En Colombia y la región predomina la debilidad interna.} Los estudios recientes para Colombia (Banco Mundial, 2024; FMI, 2024) y para Brasil, Colombia y México en conjunto (FMI, 2025) coinciden en que el componente interno explica la mayor parte de la dinámica reciente, y en que la reasignación es pequeña o solo compensa en algunos periodos. La excepción es la manufactura colombiana de 2005--2015 en Orbis, donde la reasignación mejoró la PTF. Por eso, un predominio de la reasignación en nuestros resultados industriales debe contrastarse con cuidado; no puede darse por sentado.
+
+\textbf{La salida y la entrada requieren cuidado.} Con la DOPD, la salida suma en Eslovenia (productividad laboral), Francia, Portugal, Corea y en el Reino Unido reciente, pero resta en México y en el Reino Unido de 1973--1994. La entrada puede tener cualquier signo y, como en Portugal, puede reflejar la composición por tamaño de las entrantes. Ambos componentes dependen de qué empresas capta cada encuesta, censo o base de estados financieros.
+
+\textbf{Las magnitudes no forman una clasificación de países.} Los estudios difieren en la medida de productividad, los pesos, la unidad observada, el periodo, el horizonte, la cobertura y los precios. Sirven para entender mecanismos y comparar signos con cautela.
+
+\textbf{Colombia requiere reconciliación.} El contraste con el Banco Mundial en la industria y en los servicios es la comparación más informativa pendiente, porque usa las mismas encuestas del DANE. El FMI usa otra fuente (Orbis) y otra medida (PTF), así que sirve como referencia, no como réplica. Repetir nuestro cálculo con establecimientos, cambios anuales y distintas formas de deflactar permitiría saber cuánto explica cada decisión.
