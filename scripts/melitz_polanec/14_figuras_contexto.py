@@ -70,7 +70,6 @@ guardar(fig, "productividad_inversion")
 
 # ---- 2. Tejido empresarial: empleo y productividad por tamaño ----------------------------------------------------
 gt = pd.read_csv(T / "contexto_geih_tamano.csv")
-em = pd.read_csv(T / "contexto_emicron_resumen_tamano.csv")
 pt = pd.read_csv(T / "paneles_productividad_tamano_2024.csv")
 fig, (a, b) = plt.subplots(1, 2, figsize=(10.8, 4.4), gridspec_kw={"wspace": .38, "width_ratios": [1, 1.15]})
 y = np.arange(len(gt))
@@ -84,17 +83,12 @@ a.set_xlabel("% de los ocupados, 2025")
 a.set_title("A. ¿Dónde trabajan los ocupados?")
 malla(a, "x")
 tot = lambda e: pt[pt.encuesta == e].eval("va_millones_por_trabajador*personal").sum() / pt[pt.encuesta == e].personal.sum()
-barras = [("Micronegocios:\n1 persona", em.loc[em.grupo == "1 persona", "va_por_persona_millones_anual"].iloc[0], NAR),
-          ("Micronegocios:\n2 a 3 personas", em.loc[em.grupo == "2-3 personas", "va_por_persona_millones_anual"].iloc[0], NAR),
-          ("Micronegocios:\n4 a 9 personas", em.loc[em.grupo == "4-9 personas", "va_por_persona_millones_anual"].iloc[0], NAR),
-          ("Servicios (EAS)", tot("EAS"), AZUL), ("Comercio (EAC)", tot("EAC"), AZUL), ("Industria (EAM)", tot("EAM"), AZUL)]
+barras = [("Servicios (EAS)", tot("EAS"), AZUL), ("Comercio (EAC)", tot("EAC"), AZUL), ("Industria (EAM)", tot("EAM"), AZUL)]
 y = np.arange(len(barras))
-b.barh(y, [v for _, v, _ in barras], color=[c for *_, c in barras], height=.6)
+b.barh(y, [v for _, v, _ in barras], color=[c for *_, c in barras], height=.55)
 for i, (_, v, _) in enumerate(barras):
     b.text(v + 3, i, c1(v, 0), va="center", fontsize=9.5, fontweight="bold")
-smmlv = 1.3 * 12
-b.axvline(smmlv, color=TINTA, ls=":", lw=1.2)
-b.text(smmlv + 4, 2.5, "Salario mínimo anual 2024 (sin prestaciones): 15,6", fontsize=8, color=TINTA, va="center")
+b.set_xlim(0, max(v for _, v, _ in barras) * 1.15)
 b.set_yticks(y, [n for n, *_ in barras])
 b.invert_yaxis()
 b.set_xlabel("Millones de pesos por trabajador, 2024")
@@ -198,3 +192,35 @@ for ax, ind, tit, lim in [(a, "GB.XPD.RSDV.GD.ZS", "A. Gasto en I+D (% del PIB)"
     malla(ax, "x")
 fig.subplots_adjust(left=.13, right=.97, top=.9, bottom=.12)
 guardar(fig, "id_credito")
+
+# ---- 7. Supervivencia empresarial (cifras publicadas por Confecámaras con base en el RUES) ------------------------------
+# A: Confecámaras (2023), «La supervivencia empresarial en Colombia»: cohorte creada en 2017, activa en 2022.
+# B: Confecámaras (2024), «Dinámica de cancelaciones de empresas en Colombia»: empresas canceladas 2017–2023
+#    (6 años y 2 meses; 2 años y 9 meses).
+sup = [("Total", 33.5, TINTA), ("Microempresas", 33.4, NAR), ("Pequeñas", 60.9, AZUL), ("Medianas", 73.7, AZUL), ("Grandes", 85.7, AZUL),
+       ("Personas naturales", 30.2, NAR), ("Sociedades", 44.5, AZUL)]
+vida = [("Cancelación declarada\npor el empresario", 6 + 2 / 12), ("Depuración por no\nrenovar la matrícula", 2 + 9 / 12)]
+fig, (a, b) = plt.subplots(1, 2, figsize=(10.8, 4.0), gridspec_kw={"wspace": .62, "width_ratios": [1.25, 1]})
+y = np.array([0, 1.4, 2.4, 3.4, 4.4, 5.8, 6.8])
+a.barh(y, [v for _, v, _ in sup], color=[c for *_, c in sup], height=.7)
+for yi, (_, v, _) in zip(y, sup):
+    a.text(v + 1.2, yi, f"{c1(v)} %", va="center", fontsize=9.5, fontweight="bold")
+a.axvline(40, color=GRIS, ls="--", lw=1.1)
+a.text(40.8, 7.6, "Promedio OCDE: más de 40 %", fontsize=8.3, color=GRIS, va="center")
+a.set_yticks(y, [n for n, *_ in sup])
+a.set_ylim(7.9, -.6)
+a.set_xlim(0, 100)
+a.set_xlabel("% de las empresas creadas en 2017 que seguían activas en 2022")
+a.set_title("A. Supervivencia a cinco años")
+malla(a, "x")
+b.barh(np.arange(2), [v for _, v in vida], color=[AZUL, NAR], height=.45)
+for i, (_, v) in enumerate(vida):
+    b.text(v + .12, i, f"{int(v)} años y {round((v % 1) * 12)} meses", va="center", fontsize=9.5, fontweight="bold")
+b.set_yticks(np.arange(2), [n for n, _ in vida])
+b.invert_yaxis()
+b.set_xlim(0, 10)
+b.set_xlabel("Años de funcionamiento, promedio")
+b.set_title("B. Edad al cerrar, 2017–2023")
+malla(b, "x")
+fig.subplots_adjust(left=.15, right=.97, top=.9, bottom=.14)
+guardar(fig, "supervivencia")
